@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ChatBot Admin Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<nav class="bg-purple-900 text-white p-4 flex justify-between">
+
+<h1 class="text-2xl font-bold">
+ChatBot Admin
+</h1>
+
+<div class="flex gap-6">
+<a href="#">Dashboard</a>
+<a href="#">Users</a>
+<a href="#">Analytics</a>
+<a href="#">Logout</a>
+</div>
+
+</nav>
+
+<div class="p-8">
+
+<div class="grid md:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Total FAQs</h3>
+<p id="faqCount" class="text-3xl font-bold">0</p>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Total Users</h3>
+<p id="userCount" class="text-3xl font-bold">1</p>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+<h3>Questions Asked</h3>
+<p id="questionCount" class="text-3xl font-bold">0</p>
+</div>
+
+</div>
+
+<div class="bg-white p-6 rounded shadow mb-8">
+
+<h2 class="text-xl font-bold mb-4">
+Add FAQ
+</h2>
+
+<input
+id="question"
+type="text"
+placeholder="Question"
+class="w-full border p-3 rounded mb-4"
+>
+
+<textarea
+id="answer"
+placeholder="Answer"
+class="w-full border p-3 rounded mb-4"
+></textarea>
+
+<button
+id="saveBtn"
+class="bg-purple-900 text-white px-6 py-3 rounded"
+>
+Save FAQ
+</button>
+
+</div>
+
+<div class="bg-white p-6 rounded shadow mb-8">
+
+<h2 class="text-xl font-bold mb-4">
+Stored FAQs
+</h2>
+
+<table class="w-full border">
+
+<thead>
+
+<tr class="bg-purple-900 text-white">
+
+<th class="border p-3">ID</th>
+<th class="border p-3">Question</th>
+<th class="border p-3">Answer</th>
+<th class="border p-3">Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="faqTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+
+
+
+
+</div>
+<button
+id="chatBtn"
+class="fixed bottom-6 right-6 bg-purple-900 text-white w-16 h-16 rounded-full shadow-lg text-2xl z-50"
+>
+💬
+</button>
+<div
+id="chatPopup"
+class="hidden fixed bottom-24 right-6 w-96 bg-white rounded-2xl shadow-2xl overflow-hidden z-50"
+>
+
+<div class="bg-purple-900 text-white p-4 flex justify-between">
+
+<h3>
+AI Chatbot
+</h3>
+
+<button id="closeChat">
+✕
+</button>
+
+</div>
+
+<div
+id="chatMessages"
+class="h-80 overflow-y-auto p-4 bg-gray-100"
+>
+
+<div class="bg-white p-3 rounded-lg shadow mb-3 w-fit">
+Hello! Ask me about our company.
+</div>
+
+</div>
+
+<div class="flex border-t">
+
+<input
+id="userInput"
+type="text"
+placeholder="Type message..."
+class="flex-1 p-3 outline-none"
+>
+
+<button
+id="sendBtn"
+class="bg-purple-900 text-white px-5"
+>
+Send
+</button>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
+

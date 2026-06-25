@@ -1,0 +1,24 @@
+{
+  "faq": [
+    {
+      "question": "what services do you provide",
+      "answer": "We provide AI Chatbot Development, Customer Support Automation, Lead Generation and Analytics."
+    },
+    {
+      "question": "what is your pricing",
+      "answer": "Basic Plan: $29/month, Pro Plan: $79/month, Enterprise Plan: Custom Pricing."
+    },
+    {
+      "question": "do you offer free trial",
+      "answer": "Yes, we offer a 14-day free trial."
+    },
+    {
+      "question": "how can i contact support",
+      "answer": "You can contact support at support@chatbotai.com."
+    },
+    {
+      "question": "what are your working hours",
+      "answer": "We provide 24/7 customer support."
+    }
+  ]
+}
